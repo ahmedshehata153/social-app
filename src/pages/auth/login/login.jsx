@@ -61,9 +61,9 @@ export default function Login() {
   });
   return (
     <>
-      <div className="flex justify-center items-start py-9 dark:bg-black min-h-screen">
+      <div className="flex justify-center items-start py-9 dark:bg-black min-h-screen px-2 md:px-0">
         <form
-          className="w-1/2 h-1/4  shadow-gray-800 shadow-2xl p-4 dark:bg-black"
+          className="w-full md:w-1/2  h-1/4  shadow-gray-800 shadow-2xl p-4 dark:bg-black"
           onSubmit={handleSubmit(submit)}
         >
           {apiError && <p className="bg-red-800">{apiError}</p>}

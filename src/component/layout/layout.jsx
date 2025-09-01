@@ -10,7 +10,7 @@ export default function Layout() {
     <>
       <div className="dark:bg-black">
         <AppNavbar />
-        <div className="absolute w-1/4">
+        <div className="absolute w-full md:w-1/4">
           <Offline>
             <Toast>
               <div className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-orange-100 text-orange-500 dark:bg-orange-700 dark:text-orange-200">

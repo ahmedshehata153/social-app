@@ -86,9 +86,9 @@ export default function Register() {
   });
   return (
     <>
-      <div className="flex justify-center py-9 dark:bg-black">
+      <div className="flex justify-center py-9 dark:bg-black px-2 md:px-0">
         <form
-          className="w-1/2  shadow-gray-800 shadow-2xl p-4 dark:bg-black"
+          className="w-full md:w-1/2  shadow-gray-800 shadow-2xl p-4 dark:bg-black"
           onSubmit={handleSubmit(submit)}
         >
           {apiError && <p className="bg-red-800">{apiError}</p>}
