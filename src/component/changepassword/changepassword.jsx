@@ -71,7 +71,7 @@ export default function ChangePassword() {
   });
   return (
     <>
-      <div className="flex justify-center py-9  bg-white dark:bg-black dark:text-white min-h-screen px-2 md:px-0">
+      <div className="flex justify-center items-center py-9  bg-white dark:bg-black dark:text-white min-h-screen px-2 md:px-0">
         <form
           className="w-full md:w-1/2  h-1/4  shadow-gray-800 shadow-2xl p-4 bg-white dark:bg-black dark:text-white"
           onSubmit={handleSubmit((data) => {
